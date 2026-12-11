@@ -13,5 +13,4 @@ One-pager: founder readiness scorecard and waitlist, plus a partner enquiry form
 3. Submit each form once on the live URL to check both appear under Forms.
 
 ## To change before going live
-- Add a privacy policy link in the footer (GDPR, since we collect emails).
 - The waitlist promises a "full breakdown" email. Set up that email (Netlify notification > Zapier or similar) or soften the line.
