@@ -1,4 +1,4 @@
-# TechFoundHer build platform landing page
+# TechBuildHer build platform landing page
 
 One-pager: founder readiness scorecard and waitlist, plus a partner enquiry form. Static HTML, no build step. Netlify Forms capture both.
 
